@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="nl-BE" xml:lang="nl-BE"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta name="author" content="Arno Thomaes">
+<meta name="author" content="Luc De Keersmaeker">
+<meta name="author" content="Marc Esprit">
+<meta name="author" content="Stefaan Goessens">
+<meta name="author" content="Anja Leyman">
+<meta name="author" content="Peter Van de Kerckhove">
+<meta name="author" content="Kris Vandekerkhove">
+<style>
+:root { --navbar-background: #356196; --navbar-text-color: #FFFFFF; --navbar-hover-color: #BDDDD7; --heading-color: #356196; --text-color: #595959; --link-color: #C04384; --link-footer: #f5c1dc; --missing-color: #C63526; --bs-body-font-weight: 300; --callout-tip-color: #729BB7; --callout-tip-background: #729BB744; --callout-caution-color: #EF972C; --callout-caution-background: #EF972C44; --callout-warning-color: #FFCD34; --callout-warning-background: #FFCD3444; --callout-important-color: #BE3254; --callout-important-background: #BE325444; --code-error-border: #BE3254; --code-error-background: #BE325444; --code-warning-border: #EF972C; --code-warning-background: #EF972C44; --code-argument: #EF972C; --code-comment: #282A72; --code-function: #356196; --code-logical: #C63526; --code-number: #C63526; --code-string: #006635; --code-background: #F3F3F3; --code-border: #8E9DA7; --callout-note-color: #282A72; --callout-note-background: #282A7244;}
+</style>
+<title>Vergelijking tussen de reservaten</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-75012f6658b3c02a3061aef7183822a8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Geen resultaten",
+    "search-matching-documents-text": "Gevonden documenten",
+    "search-copy-link-title": "Kopieer link om te zoeken",
+    "search-hide-matches-text": "Extra overeenkomsten verbergen",
+    "search-more-match-text": "meer overeenkomst in dit document",
+    "search-more-matches-text": "meer overeenkomsten in dit document",
+    "search-clear-button-title": "Wissen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuleren",
+    "search-submit-button-title": "Verzenden",
+    "search-label": "Zoeken"
+  }
+}</script>
+<script src="site_libs/jquery-3.5.1/jquery.min.js"></script>
+<link href="site_libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet">
+<script src="site_libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="site_libs/bootstrap-grid-3.4.1/bootstrap-grid.min.css" rel="stylesheet">
+<link href="site_libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet">
+<script src="site_libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<script src="site_libs/plotly-binding-4.12.1/plotly.js"></script>
+<script src="site_libs/typedarray-0.1/typedarray.min.js"></script>
+<link href="site_libs/plotly-htmlwidgets-css-2.25.2/plotly-htmlwidgets.css" rel="stylesheet">
+<script src="site_libs/plotly-main-2.25.2/plotly-latest.min.js"></script>
+
+
+<link rel="stylesheet" href="site_libs/quarto-contrib/quarto-project/flandersqmd-website/css/flanders_generic.css">
+</head>
+
+<body class="nav-sidebar docked nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Ga naar de hoofdinhoud</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Website">
+      <div class="navbar-container container-fluid">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Schakel navigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./reservaten.html"> 
+<span class="menu-text">Lijst met reservaten</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools tools-wide">
+    <a href="https://www.linkedin.com/company/inbo-research-institute-for-nature-and-forest/" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-linkedin"></i></a>
+    <a href="https://bsky.app/profile/inbo.be" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-bluesky"></i></a>
+    <a href="https://www.facebook.com/INBOVlaanderen/" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-facebook"></i></a>
+    <div class="dropdown">
+      <a href="" title="" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label=""><i class="bi bi-github"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="https://github.com/inbo/flandersqmd-website">
+            Source Code
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item quarto-navbar-tools-item" href="https://github.com/inbo/flandersqmd-website/issues">
+            Report a Bug
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+            <div id="quarto-search" class="" title="Zoeken"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Werkbalk">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Schakel zijbalknavigatie" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Pad"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./grafieken_over_reservaten_heen_versie.html">Vergelijking tussen de reservaten</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Sectie">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+      <a href="https://www.vlaanderen.be/inbo/home/" class="sidebar-logo-link">
+      <img src="site_libs/quarto-contrib/quarto-project/flandersqmd-website/img/inbo-logo-nl.svg" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="site_libs/quarto-contrib/quarto-project/flandersqmd-website/img/inbo-logo-nl.svg" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bosreservaten in Vlaanderen</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./cijfers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bosreservaten in cijfers</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./grafieken_over_reservaten_heen_versie.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Vergelijking tussen de reservaten</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./reservaten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Lijst met reservaten</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Schakel sectie: Lijst met reservaten">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/ename.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bos t’Ename</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/bos_terrijst.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Bos Ter Rijst</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/coolhembos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Coolhembos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/heirnisse.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">De Heirnisse</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/hannecartbos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Hannecartbos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/jansheideberg.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Jansheideberg</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/kluisbos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Kluisbos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/kolmont.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Kolmontbos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/liedekerke.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Liedekerkebos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/de_heide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meerdaalwoud- De Heide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/everzwijnbad.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meerdaalwoud- Everzwijnbad</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/pruikemakers.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meerdaalwoud- Pruikenmakers</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/muizenbos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Muizenbos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/rodebos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Rodebos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/sevendonck.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Sevendonk</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/walenbos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Walenbos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/wijnendalebos.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wijnendalebos</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/withoefse_heide.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Withoefse heide</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/zoni_n_uitbr_1995.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zoniënwoud- Zwaenepoel- 1e uitbreiding</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/zoni_n_uitbr_2010.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zoniënwoud- Zwaenepoel- 2e uitbreiding</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/zoni_n_harras_1995.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zoniënwoud- Zwaenepoel- Haras</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fiches_reservaat_qmd/zoni_n_kern_1983.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Zoniënwoud- Zwaenepoel- Oude kern</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./meer.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Meer weten/ meer lezen</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Vergelijking tussen de reservaten</h1></header>
+
+<header id="title-block-header">
+
+</header>
+
+
+<!-- Dit bestand wordt automatisch aangemaakt op basis van grafieken_over_reservaten_heen.qmd
+Maak geen aanpassingen in dit bestand, maar wel in grafieken_over_reservaten_heen.qmd -->
+<p>Bosreservaten worden met een tussentijd van 10 jaar opgemeten om de evolutie in de tijd vast te stellen. De metingen uit de verschillende periodes worden hier aangegeven als periode 1 (2000-2009), 2 (2010-2019) en 3 (2020-2029). De meeste bosreservaten zijn in elke periode opgemeten, andere zijn pas later in het netwerk opgenomen en hebben dan enkel metingen in de latere periodes.</p>
+<p>Het punt geeft de gemiddelde waarde voor het reservaat, de foutenvlaggen geven 95% betrouwbaarheidsintervallen.</p>
+<p><em>Opmerkingen</em> In de onderstaande grafieken wordt bij de vier deelgebieden van het Zoniënwoud - Joseph Zwaenepoel Reservaat de naam afgekort als <code>Z-</code> en de reservaten in Meerdaalwoud worden aangeduid met <code>M-</code>.</p>
+<p>*: Deze bossen bestaan deels of volledig uit beheerde delen.</p>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Koolstofvoorraad</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Houtvolume</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p>In dit tabblad worden de resultaten voor de bovengrondse en ondergrondse (wortels) koolstofvoorraad van levende en dode bomen weergegeven, op basis van de volumeresultaten van de cirkelplots. Volumes zijn omgerekend naar koolstofvoorraad door rekening te houden met het koolstofgehalte en specifieke houtdensiteiten per boomsoort.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="container-fluid crosstalk-bscols">
+<div class="row">
+<div class="col-xs-4">
+<div id="period" class="form-group crosstalk-input-checkboxgroup crosstalk-input">
+<label class="control-label" for="period">Selecteer periode</label>
+<div class="crosstalk-options-group">
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="1">
+<span>1</span>
+</label>
+</div>
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="2">
+<span>2</span>
+</label>
+</div>
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="3">
+<span>3</span>
+</label>
+</div>
+</div>
+<script type="application/json" data-for="period">{
+  "map": {
+    "1": ["1", "5", "8", "13", "16", "19", "21", "23", "25", "28", "31"],
+    "2": ["2", "4", "6", "9", "11", "14", "15", "17", "20", "22", "24", "26", "29", "32", "36"],
+    "3": ["3", "7", "10", "12", "18", "27", "30", "33", "34", "35", "37"]
+  },
+  "group": ["SharedData17543790"]
+}</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="cell-output-display">
+<div class="container-fluid crosstalk-bscols">
+<div class="row">
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-23e2b9897749c5ee1120" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-23e2b9897749c5ee1120">{"x":{"visdat":{"8d007a52af0d":["function () ","plotlyVisDat"]},"cur_data":"8d007a52af0d","attrs":{"8d007a52af0d":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Totale koolstofvoorraad (ton C/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Withoefse heide","Muizenbos","Sevendonk","Bos t'Ename *","M- De Heide *","Liedekerkebos","Wijnendalebos","M- Pruikenmakers","Bos Ter Rijst","M- Everzwijnbad","Jansheideberg","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- Oude kern","Z- 2e uitbreiding","Kolmontbos"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[153.98557435431505,76.197484716025343,156.73396103620894,127.4202620831756,155.53216292861174,142.29078130941247,89.820857774175991,90.372005867039178,123.22426432968842,82.095846018706098,190.95373901431444],"y":[9.6999999999999993,0.69999999999999996,11.699999999999999,6.7000000000000002,10.699999999999999,8.6999999999999993,2.7000000000000002,3.7000000000000002,7.7000000000000002,1.7,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[13.320316733099494,13.017052808459107,12.483546985265626,24.231428623865426,7.305985115251735,7.9301960904289643,6.7869905598415743,13.235138716545348,17.536314212408293,21.972639860173164,12.619035578605684]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData17543790","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[179.44054936988897,121.41904461155298,88.885100550453245,191.0824501977313,205.47287794165288,153.71753302023632,122.11696026387577,183.06305812794832,165.79278865767569,104.53960387320772,107.39607686399836,148.93014829735731,90.37175740420308,222.97007054674813,222.58847928248406],"y":[9.9000000000000004,4.9000000000000004,0.90000000000000002,11.9,12.9,6.9000000000000004,5.9000000000000004,10.9,8.9000000000000004,2.8999999999999999,3.8999999999999999,7.9000000000000004,1.8999999999999999,14.9,15.9],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[27.817879927456175,9.7248731207647285,13.344776670884574,11.881870051851218,10.084113571880382,11.201146250721266,13.641766342377093,12.07843803281396,12.407827544541785,8.935426877979074,8.3834919686822733,7.6447306413818454,7.9492453181031726,6.8122946053090212,7.5796714278573605]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData17543790","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[200.62092012926547,91.837576769657289,212.55889239680013,236.23493801882728,207.44769082520185,162.09868546977512,104.32277326607725,248.70755381863864,234.19941196311729,216.98120194538811,241.06002884472775],"y":[10.1,1.1000000000000001,12.1,18.100000000000001,11.1,8.0999999999999996,2.1000000000000001,15.1,17.100000000000001,14.1,16.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[7.9977603379424957,11.168721616949021,13.725293430914599,15.098583213186194,10.649221111117516,10.519621138724647,11.60959213548165,11.3684169123079,15.268212978910757,35.099349493541531,31.878087960543738]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData17543790","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData17543790"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-995a248d04f30d0d874c" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-995a248d04f30d0d874c">{"x":{"visdat":{"8d003d114a55":["function () ","plotlyVisDat"]},"cur_data":"8d003d114a55","attrs":{"8d003d114a55":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Bovengrondse koolstofvoorraad (ton C/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Withoefse heide","Muizenbos","Sevendonk","Bos t'Ename *","M- De Heide *","Liedekerkebos","Wijnendalebos","M- Pruikenmakers","Bos Ter Rijst","M- Everzwijnbad","Jansheideberg","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- Oude kern","Z- 2e uitbreiding","Kolmontbos"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[126.80554444651911,62.989627689577866,128.21848191253645,105.22148475782669,127.92213309734468,117.26112296827517,74.108415917856618,75.142017174623945,101.11320482867833,70.052282217134035,154.69933931097464],"y":[9.6999999999999993,0.69999999999999996,11.699999999999999,6.7000000000000002,10.699999999999999,8.6999999999999993,2.7000000000000002,3.7000000000000002,7.7000000000000002,1.7,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[11.000490921543634,10.749257455683189,10.305451319217163,19.990149877079674,6.055376701711241,6.572179916769203,5.6399475850135516,10.416571670996277,13.821629053502908,17.328592230273163,10.138060660581058]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData17543790","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[147.74213828015868,100.17544389314516,73.452581017150933,156.27001825211801,167.18052632384828,126.98706583267372,100.86760576529946,150.48499821697709,136.62493822999448,86.188379886814971,89.294698397295889,122.15206617870302,77.020659785492043,180.64238431768774,179.3941432397676],"y":[9.9000000000000004,4.9000000000000004,0.90000000000000002,11.9,12.9,6.9000000000000004,5.9000000000000004,10.9,8.9000000000000004,2.8999999999999999,3.8999999999999999,7.9000000000000004,1.8999999999999999,14.9,15.9],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[22.859787975508308,8.0350470742753544,11.028769739880554,9.8062440844269378,8.2067822889253907,9.0512394195221084,10.955479988713812,9.8829552623230619,10.16585818028981,7.3641712635846597,6.9039735045022548,6.305393422511778,6.5476522230368417,5.5542665386456704,6.1714033290792765]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData17543790","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[165.04652417347884,75.897569078545189,173.71212684359301,194.2600824343767,170.41215860319917,132.86532387234641,88.866656191268135,201.44579052091592,190.09352494142905,178.62249947114273,194.19244784110987],"y":[10.1,1.1000000000000001,12.1,18.100000000000001,11.1,8.0999999999999996,2.1000000000000001,15.1,17.100000000000001,14.1,16.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[6.5264494734883662,9.4437540093765868,11.603728788170567,12.706823951320027,8.544971987575595,8.437171394776767,9.3254869905164881,9.2091852266626226,12.601360521059416,28.2365052706505,25.753635944032823]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData17543790","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData17543790"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-97de55777a5d67d12015" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-97de55777a5d67d12015">{"x":{"visdat":{"8d002b68f3ed":["function () ","plotlyVisDat"]},"cur_data":"8d002b68f3ed","attrs":{"8d002b68f3ed":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Ondergrondse koolstofvoorraad (ton C/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Withoefse heide","Muizenbos","Sevendonk","Bos t'Ename *","M- De Heide *","Liedekerkebos","Wijnendalebos","M- Pruikenmakers","Bos Ter Rijst","M- Everzwijnbad","Jansheideberg","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- Oude kern","Z- 2e uitbreiding","Kolmontbos"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[27.180029907795948,13.207857026447485,28.515479123672481,22.19877732534891,27.610029831267056,25.029658341137289,15.712441856319369,15.229988692415231,22.111059501010082,12.043563801572061,36.254399703339807],"y":[9.6999999999999993,0.69999999999999996,11.699999999999999,6.7000000000000002,10.699999999999999,8.6999999999999993,2.7000000000000002,3.7000000000000002,7.7000000000000002,1.7,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[2.3278305648275119,2.2811372803588239,2.1986896768884447,4.242688338205058,1.2566619396846765,1.3651321879297149,1.1569132871127539,2.8496127801915834,3.7475944158370256,4.6710737635486259,2.5073584936972138]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData17543790","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[31.698411089730296,21.243600718407819,15.432519533302305,34.812431945613291,38.292351617804599,26.730467187562606,21.249354498576317,32.578059910971234,29.167850427681199,18.35122398639275,18.101378466702467,26.778082118654279,13.35109761871103,42.327686229060397,43.194336042716458],"y":[9.9000000000000004,4.9000000000000004,0.90000000000000002,11.9,12.9,6.9000000000000004,5.9000000000000004,10.9,8.9000000000000004,2.8999999999999999,3.8999999999999999,7.9000000000000004,1.8999999999999999,14.9,15.9],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[4.9939623736311951,1.6899034902012973,2.3160982554416751,2.0763941707303633,1.9079004229631902,2.1862991594817713,2.7222821831087924,2.2176860646726437,2.2806375476254499,1.5731901190013458,1.4833829169039343,1.3557569626848351,1.4232051317783685,1.2669604640791472,1.4200863170948124]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData17543790","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[35.574395955786642,15.940007691112106,38.846765553207121,41.97485558445058,37.035532222002665,29.233361597428729,15.456117074809125,47.261763297722744,44.105887021688233,38.358702474245383,46.8675810036179],"y":[10.1,1.1000000000000001,12.1,18.100000000000001,11.1,8.0999999999999996,2.1000000000000001,15.1,17.100000000000001,14.1,16.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[1.4860394637248582,1.7456626300877782,2.1445909452672538,2.4175554138368822,2.1135965430749408,2.0956671996156881,2.2980932913402814,2.1721041894338273,2.6944102867046498,6.8640965440532993,6.1274793028011807]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData17543790","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData17543790"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p>In dit tabblad worden de resultaten voor de bovengrondse volumes (levend en dood) weergegeven, op basis van de resultaten van de cirkelplots.</p>
+<div class="cell">
+<div class="cell-output-display">
+<div class="container-fluid crosstalk-bscols">
+<div class="row">
+<div class="col-xs-4">
+<div id="period" class="form-group crosstalk-input-checkboxgroup crosstalk-input">
+<label class="control-label" for="period">Selecteer periode</label>
+<div class="crosstalk-options-group">
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="1">
+<span>1</span>
+</label>
+</div>
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="2">
+<span>2</span>
+</label>
+</div>
+<div class="checkbox">
+<label>
+<input type="checkbox" name="period" value="3">
+<span>3</span>
+</label>
+</div>
+</div>
+<script type="application/json" data-for="period">{
+  "map": {
+    "1": ["1", "5", "8", "13", "16", "19", "21", "23", "25", "28", "31"],
+    "2": ["2", "4", "6", "9", "11", "14", "15", "17", "20", "22", "24", "26", "29", "32", "36"],
+    "3": ["3", "7", "10", "12", "18", "27", "30", "33", "34", "35", "37"]
+  },
+  "group": ["SharedData23e2b989"]
+}</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="cell-output-display">
+<div class="container-fluid crosstalk-bscols">
+<div class="row">
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-f6bfb6f43a0ab9094434" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-f6bfb6f43a0ab9094434">{"x":{"visdat":{"8d0047abe935":["function () ","plotlyVisDat"]},"cur_data":"8d0047abe935","attrs":{"8d0047abe935":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Totaal volume (m³/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Sevendonk","Withoefse heide","M- De Heide *","Bos t'Ename *","Muizenbos","Liedekerkebos","M- Pruikenmakers","Wijnendalebos","Jansheideberg","M- Everzwijnbad","Bos Ter Rijst","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- 2e uitbreiding","Kolmontbos","Z- Oude kern"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[512.38892087223792,199.4057699804105,424.93339271372429,361.31735802405029,442.14889508025732,421.92996477753547,338.51502587250047,263.70158356577656,388.47181719292092,289.3695629282243,572.09839232638353],"y":[11.699999999999999,0.69999999999999996,9.6999999999999993,6.7000000000000002,10.699999999999999,7.7000000000000002,5.7000000000000002,1.7,8.6999999999999993,2.7000000000000002,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[43.902040198807441,45.531471737557908,46.449937017681783,70.456791469425426,18.728089949014098,22.845485389621814,23.702114177563221,34.829108318677378,45.180266169302044,56.181545133514689,36.853281888895694]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData23e2b989","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[607.84289743186707,332.85058063923566,254.13981874627473,526.72929852118875,638.33265152607078,458.77845998538663,331.55475592631353,535.23203532688399,498.0710759348911,411.82097626078462,321.72844215578078,479.6523274051039,320.61906828392165,674.62565345912321,803.06942643603418],"y":[11.9,4.9000000000000004,0.90000000000000002,9.9000000000000004,12.9,6.9000000000000004,3.8999999999999999,10.9,7.9000000000000004,5.9000000000000004,1.8999999999999999,8.9000000000000004,2.8999999999999999,14.9,17.899999999999999],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[75.340551892397571,28.700411379241523,42.285991891578867,32.789773514108859,32.804774041325047,35.838745958742599,39.153345978591794,37.251900794365113,38.653733228712312,36.949277553809814,39.423538398753877,21.578379834243243,23.15190575767873,23.794126549250898,27.077375154052248]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData23e2b989","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[736.52407289654423,307.68777101435535,609.3425527646076,732.43187093987547,621.17820829125935,556.64385361158156,369.1229770177805,773.06528555210514,680.4954398234587,651.71424657154739,841.59519832623209],"y":[12.1,1.1000000000000001,10.1,17.100000000000001,11.1,9.0999999999999996,3.1000000000000001,15.1,16.100000000000001,14.1,18.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[29.346882619900743,38.624992422418735,42.270275733742196,43.512283217715165,36.129305338496096,34.781834382245712,36.520714076260077,35.454803510528947,48.466688016116578,111.64246772187639,107.30455638166089]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData23e2b989","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData23e2b989"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-b05e758a97949d36618a" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-b05e758a97949d36618a">{"x":{"visdat":{"8d007d962023":["function () ","plotlyVisDat"]},"cur_data":"8d007d962023","attrs":{"8d007d962023":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Volume levende bomen (m³/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Sevendonk","Withoefse heide","M- De Heide *","Bos t'Ename *","Muizenbos","Liedekerkebos","M- Pruikenmakers","Wijnendalebos","Jansheideberg","M- Everzwijnbad","Bos Ter Rijst","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- 2e uitbreiding","Kolmontbos","Z- Oude kern"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[478.4559863004356,180.55798849259233,415.86805773591885,335.32130850881163,436.02032358763,407.46988464446105,266.08559691811331,250.05691031857768,353.33027084026173,256.2065807277591,546.06812487556567],"y":[11.699999999999999,0.69999999999999996,9.6999999999999993,6.7000000000000002,10.699999999999999,7.7000000000000002,5.7000000000000002,1.7,8.6999999999999993,2.7000000000000002,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[43.902040198807441,45.531471737557908,46.449937017681783,70.456791469425426,18.728089949014098,22.845485389621814,23.702114177563221,34.829108318677378,45.180266169302044,56.181545133514689,36.853281888895694]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData23e2b989","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[560.39839774624272,302.15089898256088,223.90632149006524,507.96291453423191,601.0044408763606,423.09558109465075,317.5203879061616,512.56959203813767,480.23131882993488,303.03462720459152,295.22533732444788,433.90072928281398,291.96829427069326,642.97771408323251,676.82174005497677],"y":[11.9,4.9000000000000004,0.90000000000000002,9.9000000000000004,12.9,6.9000000000000004,3.8999999999999999,10.9,7.9000000000000004,5.9000000000000004,1.8999999999999999,8.9000000000000004,2.8999999999999999,14.9,17.899999999999999],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[75.340551892397571,28.700411379241523,42.285991891578867,32.789773514108859,32.804774041325047,35.838745958742599,39.153345978591794,37.251900794365113,38.653733228712312,36.949277553809814,39.423538398753877,21.578379834243243,23.15190575767873,23.794126549250898,27.077375154052248]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData23e2b989","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[631.65677297647153,238.07686583781711,572.58193691066219,634.38864610429641,592.07603793879559,477.68821335770866,330.34727415410384,722.90426543595663,654.65640824650711,609.74921692068733,724.83899239366838],"y":[12.1,1.1000000000000001,10.1,17.100000000000001,11.1,9.0999999999999996,3.1000000000000001,15.1,16.100000000000001,14.1,18.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[29.346882619900743,38.624992422418735,42.270275733742196,43.512283217715165,36.129305338496096,34.781834382245712,36.520714076260077,35.454803510528947,48.466688016116578,111.64246772187639,107.30455638166089]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData23e2b989","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData23e2b989"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-612926a9520b1af33f15" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-612926a9520b1af33f15">{"x":{"visdat":{"8d00682278d6":["function () ","plotlyVisDat"]},"cur_data":"8d00682278d6","attrs":{"8d00682278d6":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Volume dood hout (m³/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Sevendonk","Withoefse heide","M- De Heide *","Bos t'Ename *","Muizenbos","Liedekerkebos","M- Pruikenmakers","Wijnendalebos","Jansheideberg","M- Everzwijnbad","Bos Ter Rijst","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- 2e uitbreiding","Kolmontbos","Z- Oude kern"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[33.932934571802299,18.847781487818153,9.0653349778054828,25.99604951523866,6.1285714926273007,14.460080133074433,72.429428954387149,13.644673247198844,35.141546352659184,33.162982200465173,26.030267450817924],"y":[11.699999999999999,0.69999999999999996,9.6999999999999993,6.7000000000000002,10.699999999999999,7.7000000000000002,5.7000000000000002,1.7,8.6999999999999993,2.7000000000000002,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[7.5383758795244091,10.512850038339954,23.420878340117795,10.899007706725655,6.0148439135243423,7.6170476678496026,15.885351110753552,3.4796093595091562,4.9521829483996687,10.749553893077174,8.8196463249772155]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData23e2b989","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[47.444499685624379,30.699681656674812,30.233497256209468,18.766383986956789,37.328210649710179,35.682878890735871,14.034368020151923,22.66244328874636,17.839757104956217,108.78634905619312,26.503104831332898,45.751598122289892,28.650774013228418,31.647939375890694,126.24768638105745],"y":[11.9,4.9000000000000004,0.90000000000000002,9.9000000000000004,12.9,6.9000000000000004,3.8999999999999999,10.9,7.9000000000000004,5.9000000000000004,1.8999999999999999,8.9000000000000004,2.8999999999999999,14.9,17.899999999999999],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[25.043516374372153,4.959390579361977,5.621555514198822,4.3901752345273497,4.2823170108857118,8.6932083614424727,9.3452248736393031,5.1394664153328353,4.9773466119955989,32.565193209136311,30.588989074383935,2.7598218959208425,5.3957648661383946,7.0013662271545831,7.7837389860916417]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData23e2b989","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[104.86729992007274,69.610905176538239,36.760615853945417,98.043224835579124,29.102170352463681,78.955640253872957,38.775702863676628,50.161020116148478,25.839031576951552,41.965029650860004,116.75620593256372],"y":[12.1,1.1000000000000001,10.1,17.100000000000001,11.1,9.0999999999999996,3.1000000000000001,15.1,16.100000000000001,14.1,18.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[14.47882382317438,10.442926248755251,5.7690624734564055,9.3359119855285151,10.134801849776222,9.0752881703200554,10.316485913226677,6.1252052112118838,15.976875720283676,39.798697554904919,28.842877408474799]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData23e2b989","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData23e2b989"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</div>
+</div>
+<div class="cell-output-display">
+<div class="container-fluid crosstalk-bscols">
+<div class="row">
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-676ce17668955eab0fc2" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-676ce17668955eab0fc2">{"x":{"visdat":{"8d001fab18c1":["function () ","plotlyVisDat"]},"cur_data":"8d001fab18c1","attrs":{"8d001fab18c1":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Volume staand dood hout (m³/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Sevendonk","Withoefse heide","M- De Heide *","Bos t'Ename *","Muizenbos","Liedekerkebos","M- Pruikenmakers","Wijnendalebos","Jansheideberg","M- Everzwijnbad","Bos Ter Rijst","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- 2e uitbreiding","Kolmontbos","Z- Oude kern"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[18.994463967554221,7.2672764425215304,4.263186759116552,17.059135880003183,4.0775252032970535,7.112164050427797,42.087965724636369,6.170985725350282,22.644641356678171,23.849588254701125,9.9227202810066011],"y":[11.699999999999999,0.69999999999999996,9.6999999999999993,6.7000000000000002,10.699999999999999,7.7000000000000002,5.7000000000000002,1.7,8.6999999999999993,2.7000000000000002,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[6.1951484298450108,7.538490148652091,12.894295188114974,4.4022242773324827,2.2130548836786073,4.4097998202739594,6.8313626767116391,2.2444151553713878,2.7375309778245529,4.451787681581175,4.6276424491210841]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData23e2b989","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[22.956816985523727,9.7973942364057187,15.096831186258543,7.8835267638171551,12.51387507948389,18.366179275293074,5.6106993039844948,10.304557884135882,5.7489729588785474,57.35679200830139,14.990122666505036,26.201202628512931,9.5773165006733691,9.090762415153625,26.688275076056637],"y":[11.9,4.9000000000000004,0.90000000000000002,9.9000000000000004,12.9,6.9000000000000004,3.8999999999999999,10.9,7.9000000000000004,5.9000000000000004,1.8999999999999999,8.9000000000000004,2.8999999999999999,14.9,17.899999999999999],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[20.888945280079707,3.5679985860054613,4.509626361059544,3.5779900134534914,4.1223763172459202,4.125784967245484,4.3508442906900147,3.8554967571521224,2.2939381864688282,21.926738473322178,17.92367365915425,1.4404903060001411,4.0197002334069492,5.8843424981020114,6.3782168439330889]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData23e2b989","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[36.603995657913714,25.412742333201347,10.133586223501768,53.936650762884931,7.3797392097345194,26.995075914858965,18.734843037989979,15.649401807838858,9.9359333931299574,12.781375966338322,28.291406293789954],"y":[12.1,1.1000000000000001,10.1,17.100000000000001,11.1,9.0999999999999996,3.1000000000000001,15.1,16.100000000000001,14.1,18.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[5.7162793029954369,8.8896568107851568,2.513497895134075,4.7020537237699447,4.3763348033390717,2.6254603493681508,5.2219042443980337,3.6222502634059337,8.53099205031649,19.765558113453952,17.338807501951699]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData23e2b989","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData23e2b989"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+<div class="col-xs-6">
+<div class="plotly html-widget html-fill-item" id="htmlwidget-711a8520ad7502ba4f41" style="width:100%;height:400px;"></div>
+<script type="application/json" data-for="htmlwidget-711a8520ad7502ba4f41">{"x":{"visdat":{"8d003a6746c3":["function () ","plotlyVisDat"]},"cur_data":"8d003a6746c3","attrs":{"8d003a6746c3":{"x":{},"y":{},"mode":"markers","error_x":{},"split":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"scatter"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"legend":{"title":{"text":"Periode"}},"xaxis":{"domain":[0,1],"automargin":true,"title":"Volume liggend dood hout (m³/ha)"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Bosreservaten","zeroline":false,"tickmode":"array","tickvals":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],"ticktext":["De Heirnisse","Sevendonk","Withoefse heide","M- De Heide *","Bos t'Ename *","Muizenbos","Liedekerkebos","M- Pruikenmakers","Wijnendalebos","Jansheideberg","M- Everzwijnbad","Bos Ter Rijst","Kluisbos","Z- Haras","Z- 1e uitbreiding","Z- 2e uitbreiding","Kolmontbos","Z- Oude kern"]},"dragmode":"zoom","hovermode":"closest","showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":[14.93847060424808,11.580505045296622,4.8021482186889308,8.9369136352354754,2.0510462893302472,7.3479160826466368,30.341463229750776,7.4736875218485617,12.496904995981016,9.3133939457640498,16.107547169811323],"y":[11.699999999999999,0.69999999999999996,9.6999999999999993,6.7000000000000002,10.699999999999999,7.7000000000000002,5.7000000000000002,1.7,8.6999999999999993,2.7000000000000002,14.699999999999999],"mode":"markers","error_x":{"color":"rgba(31,119,180,1)","array":[3.6637501164425692,5.2394187958924512,15.609809554340712,7.8119923744124815,4.6245887300530644,4.8535649832318102,13.358892221055878,2.2892254861525507,3.7535265026552898,8.6030063303530753,6.7264711109498769]},"type":"scatter","key":["1","5","8","13","16","19","21","23","25","28","31"],"set":"SharedData23e2b989","name":"1","marker":{"color":"rgba(31,119,180,1)","line":{"color":"rgba(31,119,180,1)"}},"error_y":{"color":"rgba(31,119,180,1)"},"line":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[24.487682700100653,20.902287420269094,15.136666069950925,10.882857223139633,24.814335570226287,17.316699615442801,8.4236687161674286,12.35788540461048,12.090784146077668,51.429557047891734,11.512982164827863,19.550395493776961,19.073457512555052,22.55717696073707,99.559411305000808],"y":[11.9,4.9000000000000004,0.90000000000000002,9.9000000000000004,12.9,6.9000000000000004,3.8999999999999999,10.9,7.9000000000000004,5.9000000000000004,1.8999999999999999,8.9000000000000004,2.8999999999999999,14.9,17.899999999999999],"mode":"markers","error_x":{"color":"rgba(255,127,14,1)","array":[12.110558834713666,2.6893809520936478,4.928801244957242,2.982433636746888,0.73667287462953124,7.4842408860431258,7.9955791961678644,3.1126552349080612,4.5723537684794078,17.388558692040423,17.213289532115052,2.3045310524305553,3.3213584301468231,3.3389292524499088,3.9789484770078301]},"type":"scatter","key":["2","4","6","9","11","14","15","17","20","22","24","26","29","32","36"],"set":"SharedData23e2b989","name":"2","marker":{"color":"rgba(255,127,14,1)","line":{"color":"rgba(255,127,14,1)"}},"error_y":{"color":"rgba(255,127,14,1)"},"line":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null},{"x":[68.263304262159025,44.198162843336895,26.627029630443651,44.106574072694201,21.72243114272916,51.960564339013985,20.040859825686649,34.511618308309615,15.903098183821596,29.183653684521683,88.464799638773755],"y":[12.1,1.1000000000000001,10.1,17.100000000000001,11.1,9.0999999999999996,3.1000000000000001,15.1,16.100000000000001,14.1,18.100000000000001],"mode":"markers","error_x":{"color":"rgba(44,160,44,1)","array":[12.284392017079623,2.8640486648878194,4.7507863468350262,5.8482835216433129,6.6351911952832223,8.0295555711001043,7.9521620184050708,4.9704098763882749,12.479271498608798,44.303468700605421,29.673731755694092]},"type":"scatter","key":["3","7","10","12","18","27","30","33","34","35","37"],"set":"SharedData23e2b989","name":"3","marker":{"color":"rgba(44,160,44,1)","line":{"color":"rgba(44,160,44,1)"}},"error_y":{"color":"rgba(44,160,44,1)"},"line":{"color":"rgba(44,160,44,1)"},"xaxis":"x","yaxis":"y","_isNestedKey":false,"frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0,"ctGroups":["SharedData23e2b989"]},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div style="text-align: right">
+<p>Deze grafieken werden gemaakt met open source data gepubliceerd op GitHub: <a href="https://github.com/inbo/forresdat" target="_blank">forresdat_release_v0.0.2</a>.</p>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Gekopieerd!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Gekopieerd!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollbare code","output":"Scrollbare uitvoer"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p></p><div class="quarto-title-meta"><div><div class="quarto-title-meta-heading">Geschreven door</div><div class="quarto-title-meta-contents"><a href="mailto:arno.thomaes@inbo.be">Arno Thomaes</a><a href="https://orcid.org/0000-0001-5723-5976" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:luc.dekeersmaeker@inbo.be">Luc De Keersmaeker</a><a href="https://orcid.org/0000-0001-9709-512X" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:marc.esprit@inbo.be">Marc Esprit</a><a href="https://orcid.org/0000-0003-4947-6459" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:stefaan.goessens@inbo.be">Stefaan Goessens</a><a href="https://orcid.org/0009-0001-7461-3868" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:anja.leyman@inbo.be">Anja Leyman</a><a href="https://orcid.org/0000-0002-0292-6582" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:peter.vandeKerckhove@inbo.be">Peter Van de Kerckhove</a><a href="https://orcid.org/0000-0002-8058-6798" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:kris.vandekerkhove@inbo.be">Kris Vandekerkhove</a><a href="https://orcid.org/0000-0003-1954-692X" class="quarto-title-author-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></div></div><div><div class="quarto-title-meta-heading">Nagelezen door</div><div class="quarto-title-meta-contents"><a href="mailto:gerald.louette@inbo.be">Gerald Louette</a><a href="https://orcid.org/0000-0003-3548-2364" class="quarto-title-reviewer-orcid"> <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a><br><a href="mailto:geert.sterckx@vlaanderen.be">Geert Sterckx</a><br><a href="mailto:celine.ghyselen@vlaanderen.be">Céline Ghyselen</a></div></div></div><p></p>
+</div>   
+    <div class="nav-footer-center">
+<p></p><div></div><div><div class="quarto-title-meta-heading">Over INBO</div><div class="quarto-title-meta-contents">Het INBO is het onderzoeksinstituut van de Vlaamse overheid dat via onafhankelijk toegepast wetenschappelijk onderzoek, data- en kennisontsluiting het biodiversiteitsbeleid en -beheer onderbouwt en evalueert.</div><div><div class="quarto-title-meta-heading">Vestiging</div><div class="quarto-title-meta-contents">INBO Brussel, Herman Teirlinckgebouw, Havenlaan 88 bus 73, 1000 Brussel <a href="https://www.vlaanderen.be/inbo">vlaanderen.be/inbo</a></div></div></div><p></p>
+</div>
+    <div class="nav-footer-right">
+<p></p><div><div><div class="quarto-title-meta-heading">Gepubliceerd in</div><div class="quarto-title-meta-contents"><p class="date">2026</p></div></div></div><div class="quarto-title-meta-heading">Wijze van citeren</div><div class="quarto-title-meta-contents"> Thomaes, A. et al. (2026) Bosreservaten in Vlaanderen. forresdat_release_v0.0.2 (https://github.com/inbo/forresdat). Instituut voor Natuur- en Bosonderzoek  <a href="https://bosreservaten.inbo.be/">https://bosreservaten.inbo.be/</a></div><div>Exporteer referentie als<button onclick="display_export('bibtexf')" class="colophon-button">BibTex</button><button onclick="display_export('RISf')" class="colophon-button">RIS</button><button onclick="display_export('cslf')" class="colophon-button">CSL-JSON</button><script>function display_export(id) {var x = document.getElementById(id);if (x.style.display === "none") {x.style.display = "block";} else {x.style.display = "none";}}</script><pre id="bibtexf" style="display: none;">@online{
+  author = {Thomaes, Arno and De Keersmaeker, Luc and Esprit, Marc and Goessens, Stefaan and Leyman, Anja and Van de Kerckhove, Peter and Vandekerkhove, Kris},
+  title = {Bosreservaten in Vlaanderen.  forresdat_release_v0.0.2 (https://github.com/inbo/forresdat).},
+  institution = {Instituut voor Natuur- en Bosonderzoek},
+  address = {Brussel},
+  year = {2026},
+  url = {https://bosreservaten.inbo.be/}
+}</pre>
+<pre id="RISf" style="display: none;">TY  - WEB
+AU  - Thomaes, Arno
+AU  - De Keersmaeker, Luc
+AU  - Esprit, Marc
+AU  - Goessens, Stefaan
+AU  - Leyman, Anja
+AU  - Van de Kerckhove, Peter
+AU  - Vandekerkhove, Kris
+TI  - Bosreservaten in Vlaanderen.  forresdat_release_v0.0.2 (https://github.com/inbo/forresdat).
+PB  - Instituut voor Natuur- en Bosonderzoek
+CY  - Brussel
+PY  - 2026
+UR - https://bosreservaten.inbo.be/
+ER  -
+</pre><pre id="cslf" style="display: none;">{
+  "type":"webpage",
+  "title":"Bosreservaten in Vlaanderen.  forresdat_release_v0.0.2 (https://github.com/inbo/forresdat).",
+  "author":[
+    {
+      "family":"Thomaes",
+      "given":"Arno"
+    },
+    {
+      "family":"De Keersmaeker",
+      "given":"Luc"
+    },
+    {
+      "family":"Esprit",
+      "given":"Marc"
+    },
+    {
+      "family":"Goessens",
+      "given":"Stefaan"
+    },
+    {
+      "family":"Leyman",
+      "given":"Anja"
+    },
+    {
+      "family":"Van de Kerckhove",
+      "given":"Peter"
+    },
+    {
+      "family":"Vandekerkhove",
+      "given":"Kris"
+    }
+  ],
+"URL":"https://bosreservaten.inbo.be/",
+  "issued":{"date-parts":[[2026]]},
+  "publisher": "Instituut voor Natuur- en Bosonderzoek",
+  "publisher-place":"Brussel"
+}
+</pre></div><p></p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
