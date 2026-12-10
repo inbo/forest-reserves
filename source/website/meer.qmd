@@ -24,7 +24,7 @@ carbon_by_plot <- read_forresdat_table("carbon_by_plot", plottype = "CP")
 De resultaten uit het Vlaamse bosreservatenonderzoek worden zowel gepubliceerd in internationale wetenschappelijke tijdschriften, als in publicaties voor een breder publiek.
 Zo is er een nieuwsbrief waarin we jaarlijks de meest interessante resultaten toelichten.
 
-[**Bosreservatennieuws**](https://www.vlaanderen.be/inbo/publicaties?search-term=&themas=undefined&organisation-unit=-1&authors=&authorName=Selecteer+een+auteur&from=-1&until=-1&pageNumber=1&sorting=undefined&language-filter=-1&theme-filter=-1&type=2076236&searchPdf=true){target="_blank"}
+[**Bosreservatennieuws**](https://www.vlaanderen.be/inbo/publicaties?search-term=&themas=undefined&organisation-unit=-1&authors=&authorName=Selecteer+een+auteur&from=-1&until=-1&pageNumber=1&sorting=undefined&language-filter=-1&theme-filter=-1&type=2076236&searchPdf=true){target="_blank"} <!-- spell-check: ignore -->
 
 [**Publicaties van dit project**](https://pureportal.inbo.be/nl/projects/monitoring-of-spontaneous-developments-in-unmanaged-forests/publications/){target="_blank"}
 
