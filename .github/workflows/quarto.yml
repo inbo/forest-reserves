@@ -13,7 +13,7 @@ jobs:
       contents: read
     steps:
       - name: "Render quarto"
-        uses: inbo/actions/quarto_render@citeme
+        uses: inbo/actions/quarto_render@main
         with:
           path: "source/website"
           output: "output/website"
