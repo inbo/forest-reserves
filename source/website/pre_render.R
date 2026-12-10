@@ -9,11 +9,19 @@ library(forrescalc)
 plotinfo <- read_forresdat_table("plotinfo", plottype = "CP", join_plotinfo = FALSE)
 metadata <- read.csv2('../../data/metadata.csv', header = TRUE, dec = ',', sep = ';', fileEncoding = "latin1")
 
-# add forresdat version in _fiche_reservaat.qmd
+# add forresdat version in _fiche_reservaat.qmd and grafieken_over_reservaten_heen.qmd
 version <- gsub("\\s", "_", attr(plotinfo, "forresdat"))
 fiche_text <- readLines("_fiche_reservaat.qmd")
 text_changed <- gsub("(\\`r\\sversion\\`)", version, fiche_text)
 writeLines(text_changed, "_fiche_reservaat_versie.qmd")
+fiche_text <- readLines("grafieken_over_reservaten_heen.qmd")
+text_changed <- gsub("(\\`r\\sversion\\`)", version, fiche_text)
+text_changed <- c(
+  "<!-- Dit bestand wordt automatisch aangemaakt op basis van grafieken_over_reservaten_heen.qmd",
+  "Maak geen aanpassingen in dit bestand, maar wel in grafieken_over_reservaten_heen.qmd -->",
+  text_changed
+)
+writeLines(text_changed, "grafieken_over_reservaten_heen_versie.qmd")
 
 # Look up forest reserve names (needed for child documents)
 plotinfo2 <- left_join(plotinfo, metadata, by = "forest_reserve")

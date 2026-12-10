@@ -1,6 +1,9 @@
 ---
 title: Vergelijking tussen de reservaten
 toc: false
+execute:
+  cache: false
+  freeze: auto
 ---
 
 ```{r setup, include=FALSE}

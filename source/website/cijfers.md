@@ -5,7 +5,7 @@ toc: false
 
 Via deze interactieve tool kan je een aantal statistieken raadplegen.
 
-[**Grafieken over de reservaten heen**](grafieken_over_reservaten_heen.html)
+[**Grafieken over de reservaten heen**](grafieken_over_reservaten_heen_versie.html)
 
 Ben je vooral geïnteresseerd in het totaalplaatje, voor alle reservaten samen, of wil je reservaten met elkaar vergelijken dan kan je hier terecht.
 Je vindt er basisgegevens over de verschillende reservaten en meetperiodes.
