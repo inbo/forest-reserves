@@ -137,7 +137,7 @@ website:
     contents:
       - index.qmd
       - cijfers.md
-      - grafieken_over_reservaten_heen.qmd
+      - grafieken_over_reservaten_heen_versie.qmd
       - section: "Lijst met reservaten"
         href: reservaten.qmd
         contents:
